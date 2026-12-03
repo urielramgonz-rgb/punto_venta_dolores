@@ -3,8 +3,6 @@
 
 ### Ronda 1 · Dinero
 
-Se conservaron las pruebas del formateador que ya existía y se añadieron conversión de pesos a centavos y rechazo de texto inválido. La fase roja detectó que faltaba la conversión; después se implementó y pasó el grupo.
-
 ![Ronda 1, rojo: conversión pendiente](screenshots/ronda1_dinero_rojo.png)
 
 ![Ronda 1, verde: pruebas de dinero aprobadas](screenshots/ronda1_dinero_verde.png)
@@ -41,8 +39,6 @@ La prueba usa una tasa del 16 % y comprueba que subtotal más IVA sea igual al t
 
 #### 3.4 Cambio, pago insuficiente y carrito vacío
 
-El cálculo de cambio ya estaba implementado al completar el ciclo anterior; se comprobó junto con el rechazo de pago insuficiente y de carrito vacío, sin provocar un rojo artificial.
-
 ![Ronda 3.4, pruebas aprobadas](screenshots/ronda3_carrito_cambio_verde.png)
 
 ### Ronda 4 · SQLite y repositorio de productos
@@ -77,12 +73,5 @@ El ViewModel carga el catálogo, agrega dos unidades, cobra con 100 pesos, muest
 
 ![Ronda 6, suite completa aprobada](screenshots/ronda6_suite_completa_verde.png)
 
-La comprobación manual en Windows repitió el flujo con dos nieves de limón: total de $50.00, IVA incluido de $6.90 y cambio de $50.00. Después del cobro, la pantalla mostró el carrito vacío y 38 unidades disponibles.
-
 ![Ronda 6, pantalla de caja después del cobro manual](screenshots/ronda6_prueba_manual.png)
 
-## Referencias
-
-- Manual TDD de Punto de Venta proporcionado para el proyecto.
-- [Repositorio de referencia y organización de evidencias](https://github.com/Oswaldo2518/punto_venta_dolores).
-- [README del repositorio de referencia](https://github.com/Oswaldo2518/punto_venta_dolores/blob/main/README.md).
